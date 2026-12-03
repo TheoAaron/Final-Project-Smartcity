@@ -1,0 +1,149 @@
+@import "tailwindcss";
+
+:root {
+  font-family:
+    Inter,
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  color: #526158;
+  background: #fbfcf8;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-size: 14px;
+}
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+button,
+input,
+select {
+  font: inherit;
+}
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid #779b7d;
+  outline-offset: 3px;
+}
+::selection {
+  color: #29473a;
+  background: #dce9dc;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color: #d9e2d8;
+    background: #1b2420;
+  }
+  .app-shell {
+    background: #1b2420;
+  }
+  .main-column {
+    background: #1b2420;
+  }
+  .sidebar {
+    background: #202c25;
+    border-color: #334139;
+  }
+  .brand-lockup,
+  .brand-lockup strong,
+  .nav-link.active,
+  .panel-head h2,
+  .page-heading h1 {
+    color: #d9e6d9;
+  }
+  .topbar,
+  .panel,
+  .metric-card,
+  .mini-stat,
+  .scenario-card,
+  .driver-greeting,
+  .driver-trip,
+  .history-stats,
+  .qr-container {
+    background-color: #25312a;
+    border-color: #38463d;
+  }
+  .demo-notice {
+    color: #dfc5a6;
+    background: #352f27;
+    border-color: #514638;
+  }
+  .nav-link {
+    color: #abb9ad;
+  }
+  .nav-link.active,
+  .nav-link:hover {
+    background: #2f4035;
+  }
+  .panel-head p,
+  .page-heading p,
+  .metric-label,
+  .metric-bottom,
+  .facility-name span,
+  .alert-copy span,
+  .footnote {
+    color: #a0afa2;
+  }
+  .metric-value,
+  .balance-total strong,
+  .mini-stat > b,
+  .facility-name b,
+  .alert-copy b,
+  .panel-head h2,
+  .page-heading h1 {
+    color: #d7e3d6;
+  }
+  .map-illustration {
+    filter: brightness(0.78) saturate(0.8);
+  }
+  .facility-row,
+  .alert-row,
+  .deposit-row,
+  .route-stop,
+  .pending-deposit,
+  .point-input-row,
+  .responsive-table td {
+    border-color: #344139;
+  }
+  .small-select,
+  .role-select-wrap select,
+  .search-field,
+  .input-label input,
+  .input-label select,
+  .number-input {
+    color: #d4ded4;
+    background: #25312a;
+    border-color: #3d4b40;
+  }
+  .search-field input,
+  .number-input input {
+    color: #d4ded4;
+  }
+  .page-footer {
+    border-color: #334139;
+  }
+  .reward-panel h2,
+  .incentive-form,
+  .reward-panel,
+  .route-stop-copy > b,
+  .deposit-category b,
+  .driver-greeting b,
+  .driver-trip > b {
+    color: #d5e0d4;
+  }
+}
